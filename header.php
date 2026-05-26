@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <!-- ウェブページの文字エンコーディングを指定するために使用されます。 -->
+    <meta charset="utf-8" />
+    <!-- ウェブページのビューポート（表示領域）の設定を指定します。 -->
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <!-- ウェブページのタイトルに使用されます。 -->
+    <title>cocoro雑貨店</title>
+    <!-- ウェブページの簡潔な説明や概要を提供するために使用されます。 -->
+    <meta name="description" content="こころに優しいひとときを" />
+    <!-- モバイルブラウザが電話番号の検出やリンク化を行わないように設定しています。 -->
+    <meta name="format-detection" content="telephone=no" />
+    <!-- ファビコンを設定しています。 -->
+    <link rel="icon" href="image/favicon.ico">
+    <!-- Google Fontsの「Zen Kaku Gothic New」を設定しています。 -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New&display=swap" rel="stylesheet">
+    <!-- reset.cssは、destyleを使用しています。 -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/destyle.css@1.0.15/destyle.css"
+    />
+   <?php wp_head(); ?>
+  </head>
+  <body <?php body_class(); ?>>
+     <header id="header" class="header u-wrapper">
+        <a href="index.html"><img class="header__logo" src="<?php echo get_template_directory_uri(); ?>/image/logo.svg" alt="ロゴ画像"></a>
+        <nav class="header__nav">
+          <ul class="header__list">
+            <li class="header__menu"><a class="header__menuLink" href="#">トップ</a></li>
+            <li class="header__menu"><a class="header__menuLink" href="#">商品紹介</a></li>
+            <li class="header__menu"><a class="header__menuLink" href="#">ブログ</a></li>
+            <li class="header__menu"><a class="header__menuLink" href="#">お問い合わせ</a></li>
+          </ul>
+        </nav>
+    </header>

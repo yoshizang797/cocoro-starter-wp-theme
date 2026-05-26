@@ -1,0 +1,51 @@
+@use "../function/mediaquery" as *;
+
+.header {
+  height: 100px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+
+  @include mq(tab) {
+    height: auto;
+    padding: 0;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    max-width: none;
+  }
+}
+
+@include mq(tab) {
+  .header__logo {
+    margin: 11px 30px;
+    width: 120px;
+  }
+}
+
+@include mq(tab) {
+  .header__nav {
+    width: 100%;
+    background-color: #f4eed8;
+  }
+}
+
+.header__list {
+  display: flex;
+  gap: 20px;
+
+@include mq(tab) {
+    padding: 8px 20px;
+    justify-content: center;
+ }
+}
+
+.header__menuLink {
+  font-weight: 500;
+  font-size: 16px;
+
+@include mq(tab) {
+    font-size: 14px;
+  }
+}

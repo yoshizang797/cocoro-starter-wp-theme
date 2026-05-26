@@ -1,0 +1,24 @@
+@use "_sass/setting/color";
+@use "_sass/setting/typography";
+@use "_sass/setting/breakpoints";
+
+@use "_sass/function/mediaquery";
+
+@use "_sass/base/base";
+@use "_sass/base/reset";
+
+@use "_sass/layout/header";
+@use "_sass/layout/footer";
+@use "_sass/layout/container";
+@use "_sass/layout/main";
+@use "_sass/layout/sidebar";
+
+@use "_sass/object/project/firstView";
+@use "_sass/object/project/news";
+@use "_sass/object/project/special";
+@use "_sass/object/project/category";
+@use "_sass/object/project/popularity";
+@use "_sass/object/project/post";
+
+@use "_sass/object/utility/wrapper";
+@use "_sass/object/component/sectionHeading";

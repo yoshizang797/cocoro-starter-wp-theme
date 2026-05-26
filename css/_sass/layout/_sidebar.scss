@@ -1,0 +1,30 @@
+@use "../function/mediaquery" as *;
+
+.sidebarLeft {
+  display: flex;
+  flex-direction: column;
+
+@include mq(sp) {
+    gap: 40px;
+  }
+}
+
+/*--------------------------------
+aside
+---------------------------------*/
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 33px;
+  padding: 64px 0;
+  width: 28%;
+
+@include mq(PC) {
+   width: 100%;
+  }
+
+@include mq(sp) {
+    padding: 0 0 50px;
+    gap: 42px;
+  }
+}

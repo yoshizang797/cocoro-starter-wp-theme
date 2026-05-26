@@ -1,0 +1,14 @@
+@use "../function/mediaquery" as *;
+
+.container {
+  display: flex;
+  gap: 40px;
+
+@include mq(tab) {
+    flex-direction: column;
+  }
+
+@include mq(sp) {
+    gap: 50px;
+  }
+}

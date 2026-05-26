@@ -1,0 +1,58 @@
+@use "../../function/mediaquery" as *;
+
+.popularity__linkText {
+  display: flex;
+  align-items: center;
+  font-size: 16px;
+  width: -moz-fit-content;
+  width: fit-content;
+  margin-left: auto;
+
+@include mq(sp) {
+    margin-bottom: 20px;
+  }
+}
+
+.popularity__item {
+  border-top: 1px solid #e8e3d2;
+  display: flex;
+  gap: 20px;
+  padding: 14px 0;
+}
+.popularity__item:last-child {
+  border-bottom: 1px solid #e8e3d2;
+}
+
+.popularity__link {
+  display: flex;
+  gap: 20px;
+  padding: 14px 0;
+}
+
+.popularity__itemDate {
+  font-size: 14px;
+
+@include mq(sp) {
+    font-size: 16px;
+  }
+}
+
+.popularity__itemText {
+  font-size: 14px;
+
+@include mq(sp) {
+    font-size: 16px;
+  }
+}
+
+.post__title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+@include mq(sp) {
+  .post__linkImg {
+    width: 30px;
+  }
+}

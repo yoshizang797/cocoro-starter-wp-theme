@@ -1,0 +1,38 @@
+@use "../../function/mediaquery" as *;
+
+.firstView {
+  position: relative;
+}
+
+.firstView__img {
+  width: 100%;
+  height: 500px;
+  -o-object-fit: cover;
+     object-fit: cover;
+
+@include mq(tab) {
+    height: 240px;
+  }
+}
+
+.firstView__title {
+  width: 580px;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 40px;
+  text-align: center;
+  background-color: rgba(255, 253, 247, 0.9);
+  padding: 8px 32px;
+
+@include mq(tab) {
+    width: 302px;
+    font-size: 22px;
+    padding: 3px 10px;
+  }
+}
+.firstView__title .firstView__title--bold {
+  display: block;
+  font-weight: 500;
+}

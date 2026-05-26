@@ -1,0 +1,86 @@
+@use "../../function/mediaquery" as *;
+
+.special {
+  display: flex;
+  flex-direction: column;
+
+@include mq(sp) {
+    gap: 30px;
+  }
+}
+
+.special__top {
+  display: flex;
+  flex-direction: column;
+  gap: 36px;
+}
+
+.special__contents {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-width: 640px;
+}
+
+.special__img {
+  width: 100%;
+}
+
+.special__pickup {
+  max-width: 640px;
+  width: 100%;
+
+@include mq(sp) {
+    width: 100%;
+  }
+}
+
+.special__detail {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.special__detailDate {
+  font-size: 14px;
+  font-weight: 500;
+  margin: 10px 0;
+}
+
+.special__detailTitle {
+  font-size: 15px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.special__detailText {
+  font-size: 15px;
+  letter-spacing: 0.06em;
+  margin-bottom: 35px;
+}
+
+.special__bottom {
+  display: flex;
+  gap: 24px;
+
+@include mq(sp) {
+    flex-direction: column;
+    gap: 30px;
+  }
+}
+
+.special__item {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  flex: 1;
+}
+
+.special__linkText {
+  display: flex;
+  align-items: center;
+  font-size: 15px;
+  width: -moz-fit-content;
+  width: fit-content;
+  margin-left: auto;
+}

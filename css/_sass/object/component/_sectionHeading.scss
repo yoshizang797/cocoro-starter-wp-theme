@@ -1,0 +1,17 @@
+@use "../../function/mediaquery" as *;
+
+
+.u-sectionHeading {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.u-sectionTitle {
+  font-weight: 500;
+  font-size: 32px;
+
+  @include mq(tab) {
+    font-size: 24px;
+  }
+}

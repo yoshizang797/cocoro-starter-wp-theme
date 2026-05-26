@@ -1,0 +1,18 @@
+@use "../function/mediaquery" as *;
+
+.main {
+  padding: 64px 0;
+  width: 69%;
+
+@include mq(pc) {
+    width: 100%;
+  }
+
+@include mq(tab) {
+    padding: 50px 0;
+  }
+
+@include mq(sp) {
+    padding: 50px 0 30px;
+  }
+}
